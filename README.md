@@ -1,15 +1,15 @@
 
 # 1. Built-in Functions -Binary Conversion Using Built-in Functions in Python
 
-## 🎯 Aim
+## Aim
 To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
 
-## 🧠 Algorithm
+## Algorithm
 1. Assign the value `16` to a variable `a`.
 2. Use the built-in `bin()` function to convert the number to binary.
 3. Print the result.
 
-## 🧾 Program
+## Program
 ```py
 a=16
 print(bin(a))
@@ -23,17 +23,17 @@ Successfully wrote a Python program to convert the number **16** into its **bina
 
 # 2. Functions in Python: Modulo Calculator
 
-## 🎯 Aim
+## Aim
 To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
 
-## 🧠 Algorithm
+## Algorithm
 1. Define a function called `result` that takes two arguments `a` and `b`.
 2. Inside the function, compute the modulo using `a % b`.
 3. Print the result of the modulo operation.
 4. Get two integer inputs from the user.
 5. Call the `result` function with the user-provided values.
 
-## 🧾 Program
+## Program
 ```py
 def result(a,b):
     return a%b
@@ -47,15 +47,15 @@ Successfully wrote a Python program that defines a function which accepts two va
 
 # 3.Lambda Function in Python: Addition of Two Numbers
 
-## 🎯 Aim
+## Aim
 To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
 
-## 🧠 Algorithm
+## Algorithm
 1. Get two integer inputs from the user.
 2. Use a **lambda function** to define a function `f` that returns `a + b`.
 3. Call the function with the user inputs and print the result.
 
-## 🧾 Program
+## Program
 ```py
 add=lambda a,b: a+b
 print("Sum of given is",add(int(input("Enter any number")),int(input('Enter any number'))))
@@ -74,13 +74,13 @@ This project demonstrates a simple Python program to generate **Pascal’s Trian
 
 ---
 
-## 🎯 Aim
+## Aim
 
 To write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
 
 ---
 
-## 🧠 Algorithm
+## Algorithm
 
 1. Start the program.
 2. Input the number of rows from the user.
@@ -96,7 +96,7 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ---
 
-## 🧪 Program
+## Program
 ```py
 import math
 rows=int(input())
@@ -117,10 +117,10 @@ Successfully wrote a Python program that generates **Pascal's Triangle** using n
 
 # 5. Loops in Python: Palindrome Number Checker
 
-## 🎯 Aim
+## Aim
 To write a Python program that checks whether a given number is a **palindrome** using loops.
 
-## 🧠 Algorithm
+## Algorithm
 1. Get input from the user and assign it to a variable `num`.
 2. Assign the value of `num` to a temporary variable `temp`.
 3. Initialize a variable `rev` to 0 (used to store the reversed number).
